@@ -37,15 +37,15 @@ const projects = [
     link: "https://www.jiyajr.com/",
     github: "https://github.com/prashant1s/ecomm",
   },
-//   {
-//     title: "AI Writing Assistant",
-//     description:
-//       "An intelligent writing tool powered by GPT-4, helping users create better content faster.",
-//     image: "/projects/project3.png",
-//     tags: ["React", "OpenAI", "Python", "FastAPI"],
-//     link: "#",
-//     github: "#",
-//   },
+  {
+    title: "AI Exam Proctoring Platform",
+    description:
+      "Built and deployed a role-based examination platform supporting timed exams and automated integrity scoring.",
+    image: "/projects/project3.png",
+    tags: ["React", "postgreSQl", "Next js", "Tensorflow js"],
+    link: "https://exam-monitor-pi.vercel.app/login",
+    github: "https://github.com/prashant1s/exam-monitoring",
+  },
   
 ];
 
