@@ -2,6 +2,16 @@ import { ArrowUpRight, Github } from "lucide-react";
 import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
 const projects = [
   {
+    title: "VirtualAI Component Library",
+    description:
+      "Built an AI-powered React component library for browsing prebuilt UI components, generating custom JSX, and copying production-ready code into projects.",
+    image: "/projects/virtual-componentlib.png",
+    tags: ["React", "Tailwind CSS", "AI", "Component Library"],
+    link: "https://virtual-componentlib.vercel.app/",
+    github:
+      "https://github.com/prashant1s/virtual_componentlib/tree/main/virtual-ui",
+  },
+  {
     title: "Realtime Chat App",
     description:
       " Developed and deployed a full-stack, real-time chat application using the MERN stack.",
